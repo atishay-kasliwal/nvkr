@@ -979,7 +979,7 @@ selections retain their separate third-party pins, frozen overrides and historic
 runtime evidence. The [scheduled nightly](nvke-nightly.md) resolves latest
 NVKE main once and runs a fresh local build plus the full native Go site/tenant
 E2E in one public GitHub-hosted AMD64 job. It retains NVIDIA OVN and publishes no
-products. The retired ARM64 published-artifact consumer is not invoked.
+products. The retired ARM64 published-artifact consumer is removed.
 
 The native VM recipe stages `dhcp-identifier: mac` for both hosts through NVKE's
 existing image-input composer. This makes DHCPv4 use the NIC MAC rather than an

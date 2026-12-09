@@ -977,7 +977,8 @@ deployment stdout and stderr remain private. Success requires the full test and
 joined cleanup, rather than a progress observation or child subtest alone.
 The ARM64 build/publish/consume nightly cycle is retired. Generated ARM64
 producer workflows remain available under their existing ARC admission policies,
-but no nightly invokes them or the legacy published-artifact consumer.
+but no nightly invokes them. The published-artifact consumer is removed, and
+`scripts/nightly-build.sh` remains as uninvoked legacy code.
 
 KVM and observed capacity are prerequisites. The six-hour job passes its remaining
 deadline to Go, which preserves two hours for independent cleanup.

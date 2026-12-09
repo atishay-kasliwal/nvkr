@@ -139,8 +139,8 @@ OCI images, QCOW2 files and private diagnostics remain on the disposable runner.
 There is no public-error option. Trusted NVKE code retains sudo/Docker access on
 that runner; these unsigned diagnostics grant no release or publication authority.
 
-The ARM64 build/publish/consume nightly is retired. Its generated ARM64 producer workflows and two Definitions are removed; no nightly invokes
-the legacy published-artifact consumer. The maintained signed candidate is the composite below.
+The ARM64 build/publish/consume nightly is retired. Its generated ARM64 producer workflows, two Definitions and the published-artifact consumer are
+removed. `scripts/nightly-build.sh` remains as uninvoked legacy code. The maintained signed candidate is the composite below.
 
 ## Dispatch a complete floating GPU-site candidate
 

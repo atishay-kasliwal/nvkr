@@ -291,8 +291,7 @@ contracts without live GitHub writes.
 
 The ARM64 build/publish/consume nightly cycle is retired. `nightly-build.sh` remains as
 uninvoked legacy code pending removal; no maintained nightly supplies its dispatch inputs.
-The current
-[nightly](../docs/nvke-nightly.md) builds and tests locally on public hosted AMD64.
+The current [nightly](../docs/nvke-nightly.md) builds and tests locally on public hosted AMD64.
 
 - `demo-catalog-change.sh` exercises previewed and machine-managed source pin
   changes against an isolated catalog copy.
